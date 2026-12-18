@@ -1,23 +1,43 @@
 <?php
 
-    $lang_discord_integration = ["discord_integration_title" => "<h2>Configuration PTRE / Discord</h2>",
-"discord_integration_intro" => '<center><b>Cette action permet au bot PTRE de récupérer toutes les API de RE<br> que vous posterez sur les channels de votre discord.</b></center><br><br>',
-"discord_integration_not_connected" => 'Vous devez être connecté en tant qu\'administrateur (ou créateur) d\'équipe pour récupérer votre clé d\'association Discord.<br>Sans cela, vous ne pourrez pas connecter votre Discord à votre équipe.</span><br><br><a href="/?page=team">Se connecter | Créer Equipe</a>',
-"discord_integration_steps_part1" => '<h3>Etapes à suivre :</h3><ol>
-        <li><b></span><a href="/?page=team">Créer une Equipe</a>. Sauvegarder la clé ADMIN, donner la clé TEAM à vos alliés.</b></li>
-        <li><b>Inviter le bot PTRE sur votre serveur Discord</b>. Pour cela, <b>connecter vous à Discord</b> dans votre navigateur et suivez le <a href="https://discordapp.com/oauth2/authorize?&client_id=512294332058042388&scope=bot" target="_blank">lien afin d\'inviter le bot Paye-Ton-RE</a>.<br>(Il n\'est pas nécessaire que le bot ait les droits administrateur).</li>
-        <li><b>Configurer les droits d\'accès du bot</b> : Ajouter le bot dans les canaux oû vous souhaiter détecter et sauvegarder les RE.<br>(<i>Vous pouvez, par exemple, créer un channel dédié "<b>paye-ton-re</b>" et ne pas l\'inviter ailleurs</i>).</li>
-        <li>Dans un channel oû le bot PTRE se trouve, <b>copier la clé WO</b> ',
-"discord_integration_steps_part2" => 'afin d\'effectuer la <b>correspondance entre votre équipe et votre serveur Discord</b>.<br>Si vous recevez un message du bot disant "<i>Association faite.</i>" alors le tour est joué !</li>
-        <li><b>Copier/coller une clé API de RE sur votre Discord.</b> Celui-sera alors importé dans votre Equipe.</li>
-        <li>Ajouter un univers par défaut via la commande <b>!ptre !default [pays]-[univers_id]</b>.</li>
-        <li>Consulter l\'aide : <b>!ptre</b></li>
-        </ol>
-        <br><br><h3>Notes :</h3>
-        <ul><li>Si vous ne faites pas la correspondance WO entre votre serveur Discord et votre équipe, alors tous les RE postés sur votre Discord seront publics (étant donné que le bot ne saura pas à qui les attribuer).</li>
-        <li><b>Un serveur Discord ne peut pointer que vers une seule Equipe</b> (la votre).</li>
-        <li>Par contre, <b>plusieurs serveurs Discord différents peuvent pointer vers la même Equipe</b> (votre serveur + le serveur de vos alliés, par exemple). Il suffit que les serveurs Discord alliés utilisent la clé WO de la même équipe.</li>
-        <li>Vous pouvez changer l\'équipe associée à votre serveur Discord à tout moment (en copiant-collant une autre clé WO).</li>
-        <li><a href="/?page=privacy">Politique de confidentialité</a></li>
-        </ul>',
-"discord_integration_copy_key" => "Copier cette clé dans Discord : "];
+    // Texts of the discord_integration page (pages/discord_integration.php) only
+    $lang_discord_integration = [
+"title" => "Configurer PTRE sur Discord",
+"intro" => "Le bot PTRE importe dans votre équipe les rapports d'espionnage (RE) postés sur votre Discord et y publie les notifications : RE poussés par OGLight / Infinity / EasyPTRE, évènements de la galaxie et combats (Expedetector). Choisissez le parcours qui correspond à votre Discord et suivez les étapes.",
+"prereq_title" => "Avant de commencer",
+"prereq_text" => "Il vous faut une <a href='/?page=team'>équipe PTRE</a> et sa <b>clé WO</b> (<code>wo-xxxx-xxxx-xxxx-xxxx</code>) : c'est elle qui relie votre Discord à votre équipe.",
+"prereq_not_connected" => "Connectez-vous en tant qu'administrateur (ou créateur) de l'équipe pour afficher votre clé WO : <a href='/?page=team'>se connecter / créer une équipe</a>.",
+"prereq_key" => "Clé WO de l'équipe",
+"prereq_key_note" => "La clé WO change après chaque association : rechargez cette page pour obtenir la nouvelle.",
+"copy" => "Copier",
+"copied" => "Copié !",
+"paths_title" => "Choisissez votre parcours",
+"single_title" => "Discord classique (un seul univers)",
+"single_desc" => "Votre équipe joue un seul univers sur ce Discord : un salon par type de notification.",
+"multi_title" => "Discord multi-univers (auto-channel)",
+"multi_desc" => "Votre équipe joue plusieurs univers sur ce Discord : un salon par univers et par type de notification.",
+"step_invite_title" => "Inviter le bot PTRE",
+"step_invite_text" => "Connectez-vous à Discord dans votre navigateur et <a href='%s' target='_blank' rel='noopener'><b>invitez le bot PTRE</b></a> sur votre serveur. Il n'a pas besoin des droits administrateur.",
+"step_channels_title" => "Créer les salons",
+"single_channels_text" => "<p>Créez un salon pour chaque type de notification, par exemple <code>ptre-reports</code> (RE), <code>ptre-galaxy</code> (galaxie) et <code>ptre-fights</code> (combats).</p><p><b>Les noms de ces salons n'ont pas d'importance</b> : vous les choisirez dans le formulaire. Le bot doit pouvoir y <b>voir le salon, envoyer des messages et intégrer des liens</b>.</p>",
+"multi_channels_text" => "<p><b>Salons par défaut</b> (noms libres, vous les choisirez dans le formulaire) : par exemple <code>ptre-reports</code>, <code>ptre-galaxy</code> et <code>ptre-fights</code>. Ils reçoivent les notifications des univers sans salon dédié.</p><p><b>Salons par univers</b> (noms <b>exacts</b>) : pour chaque univers, <code>ptre-&lt;pays&gt;-&lt;univers&gt;</code>, <code>…-gala</code> et <code>…-fights</code>, par exemple <code>ptre-fr-123</code>, <code>ptre-fr-123-gala</code> et <code>ptre-fr-123-fights</code>.</p><p>Le bot doit pouvoir <b>voir ces salons, y envoyer des messages et intégrer des liens</b>.</p>",
+"step_run_title" => "Lancer la configuration",
+"step_run_text" => "Tapez <code>/ptre-config</code> (ou <code>!ptre !config</code>) dans un salon où se trouve le bot. Le formulaire ne s'affiche que pour vous.",
+"step_form1_title" => "Étape 1 : équipe, univers et RE",
+"single_form1_text" => "Bouton 🔑 : collez votre <b>clé WO</b>. Choisissez la <b>langue du bot</b>, votre <b>univers par défaut</b> et votre <b>salon des RE</b> (par ex. <code>ptre-reports</code>).",
+"multi_form1_text" => "Bouton 🔑 : collez votre <b>clé WO</b>. Choisissez la <b>langue du bot</b>, votre <b>univers principal</b> comme univers par défaut, et votre salon des RE par défaut (par ex. <code>ptre-reports</code>).",
+"step_form23_title" => "Étapes 2 et 3 : galaxie et combats",
+"single_form23_text" => "Choisissez votre salon de galaxie (par ex. <code>ptre-galaxy</code>) et le rang minimum, puis votre salon de combats (par ex. <code>ptre-fights</code>). Laissez vide pour désactiver.",
+"multi_form23_text" => "Choisissez vos salons de galaxie (avec le rang minimum) et de combats par défaut (par ex. <code>ptre-galaxy</code> et <code>ptre-fights</code>) : ils activent ces notifications et servent de salons de secours.",
+"step_auto_title" => "Étape 4 : multi-univers (auto-channel)",
+"single_auto_text" => "Choisissez <b>Désactivé</b>.",
+"multi_auto_text" => "Choisissez <b>Activé</b>. Le bot affiche les salons attendus pour vos univers : ✅ existe, ⚠️ le bot ne peut pas y écrire, ❌ à créer.",
+"step_test_title" => "Étape 5 : test et enregistrement",
+"single_test_text" => "Choisissez <b>Oui</b> pour recevoir une notification de test dans chaque salon, puis cliquez sur <b>Enregistrer</b>. Un bilan est posté dans le salon.",
+"multi_test_text" => "Choisissez <b>Oui</b> : deux notifications de test par type (univers par défaut et un autre univers) vérifient que chacune arrive dans le bon salon. Cliquez sur <b>Enregistrer</b>.",
+"step_check_title" => "Vérifier",
+"single_check_text" => "Tapez <code>!ptre</code> pour afficher la configuration, puis collez une clé API de RE pour tester l'import. Aide : <code>!ptre !help</code>.",
+"multi_check_text" => "Tapez <code>!ptre</code> pour afficher la configuration. Dans un salon <code>ptre-fr-123</code>, les commandes (<code>!ptre !last</code>, recherche…) sont filtrées sur cet univers. Aide : <code>!ptre !help</code>.",
+"notes_title" => "Bon à savoir",
+"notes_list" => "<ul><li>Les RE postés sur un Discord associé sont <b>privés à votre équipe</b>. Sans association, ils sont publics.</li><li>Un serveur Discord n'est associé qu'à <b>une seule équipe</b>, mais plusieurs serveurs Discord peuvent utiliser la même équipe (le vôtre et celui de vos alliés, par exemple).</li><li>Pour changer d'équipe, relancez <code>/ptre-config</code> avec la clé WO de la nouvelle équipe (ou collez-la dans un salon).</li><li>Modifiez la configuration à tout moment avec <code>/ptre-config</code>.</li><li><a href='/?page=privacy'>Politique de confidentialité</a> - <a href='/?page=terms'>Conditions d'utilisation</a> - <a href='https://discord.gg/WsJGC9G' target='_blank' rel='noopener'>Discord officiel PTRE</a></li></ul>",
+];

@@ -7,16 +7,16 @@
 "splash_features_title" => "Otras características",
 "splash_splash" => '<b>PTRE es una herramienta fácil de usar para guardar y compartir informes de espionaje.</b> Puede guardar informes de espionaje desde:
         <ul><li><b>Discord</b>, instalando el bot PTRE</li>
-        <li><a href="https://openuserjs.org/scripts/nullNaN/OGLight" target="_blank">OGLight</a>, instalando el complemento en tu navegador</li>
+        <li><a href="https://greasyfork.org/fr/scripts/514909-oglight/code" target="_blank">OGLight</a>, instalando el complemento en tu navegador</li>
         <li><a href="https://openuserjs.org/scripts/GeGe_GM/EasyPTRE" target="_blank">EasyPTRE, official script para PTRE</a> (compatible con AGR, OGL, OGI)</li>
         <li>OGame Infinity</li>
         <li>Directamente a través del sitio web</li></ul>
 
-        <b>Tus informes de espionaje se compartirán únicamente con tus compañeros de equipo</b>. PTRE también puede crear un perfil de actividad dentro del juego, administrar y ordenar informes de espionaje. 
-        <br><br>Para empezar, sólo necesitas <a href="/?page=team">crear tu equipo</a> y <a href="https://discordapp.com/oauth2/authorize?&client_id=512294332058042388&scope=bot" target="_blank">instalar PTRE bot</a>.
+        <b>Tus informes de espionaje se compartirán únicamente con tus compañeros de equipo</b>. PTRE también puede crear un perfil de actividad dentro del juego, administrar y ordenar informes de espionaje.
+        <br><br>Para empezar, sólo necesitas <a href="/?page=team">crear tu equipo</a> y <a href="https://discordapp.com/oauth2/authorize?&client_id=512294332058042388&scope=bot%20applications.commands" target="_blank">instalar PTRE bot</a>.
         <br><br>A continuación encontrarás todas las funciones de PTRE.',
 "splash_invitation_bot" => '<h3>Invita al bot PTRE a tu servidor de Discord</h3>
-            <br>Para utilizar plenamente las funciones de PTRE, debes <a href="https://discordapp.com/oauth2/authorize?&client_id=512294332058042388&scope=bot" target="_blank">invitar al bot PTRE</a> a tu servidor de Discord. 
+            <br>Para utilizar plenamente las funciones de PTRE, debes <a href="https://discordapp.com/oauth2/authorize?&client_id=512294332058042388&scope=bot%20applications.commands" target="_blank">invitar al bot PTRE</a> a tu servidor de Discord.
             <br><br>El bot <b>no necesita ningún derecho de administrador</b>.
             <br><br>Y no es necesario que esté en todos y cada uno de los canales de tu servidor.',
 "splash_channel" => '<h3>Configurar el acceso del bot</h3>
@@ -25,13 +25,7 @@
                         <li>A todos tus canales</li>
                         <li>O solo a un canal dedicado</li>
                     </ul>',
-"splash_associate" => '<h3>Crea un equipo y asocia tu servidor de Discord</h3>
-                    <a href="/?page=team">Crea tu equipo</a> oEn el sitio web de PTRE. Luego, obtén tu clave <b>API-WO</b> y cópiala en un canal de Discord para hacer coincidir tu servidor con tu equipo..
-
-                    <br><br>Todos los informes de espionaje publicados serán privados para tu equipo.
-                    <br>Puedes asociar varios servidores de Discord a un mismo equipo.
-
-                    <br><br>Sin asociación, los informes de espionaje serán públicos.',
+"splash_associate" => '<h3>Crea un equipo y configura tu servidor de Discord</h3><a href="/?page=team">Crea tu equipo</a> en el sitio web de PTRE y luego escribe <b>/ptre-config</b> en tu servidor de Discord: un formulario te guía para asociar tu servidor a tu equipo (clave WO), elegir el universo por defecto, el canal de informes y las notificaciones.<br><br>Todos los informes publicados en este Discord serán <b>privados para tu equipo</b>. Sin asociación, son públicos.<br><br><a href="/?page=discord_integration">Guía completa de configuración de Discord</a>',
 "ptre_example" => '<h3>Importar informes de espionaje desde Discord</h3>
         Copia las claves API de los informes de espionaje a tu servidor Discord: se enviarán directamente al sitio web de PTRE y se almacenarán en la base de datos eterna de tu equipo.<br><br><b>¡Además, te mostrará la evolución de la flota!</b>',
 "splash_re" => '<h3>Consulta la evolución de la flota</h3>
@@ -64,13 +58,13 @@
 "splash_flash" => '<h3>Informe flash</h3>
                     ¡A través de un comando de Discord, <b>enumera todas las posiciones de la flota</b> de cualquier jugador!<br>(se omitirán los bancos)',
 "splash_oglight" => '<h3>Integración OGLight / Infinity</h3>
-                    
+
                     <b>PTRE está integrado con OGLight.</b> ¡Puedes <b>enviar directamente</b> tus informes de espionaje <b>desde el juego a través de OGLight!</b>
                     <br><br>OGLight / PTRE puede <b>mostrar un perfil de actividad dentro del juego</b> (detalles a continuación).
-                    <br><br><a href="https://openuserjs.org/scripts/nullNaN/OGLight" target="_blank">¡Empiece a utilizar OGLight!</a>
+                    <br><br><a href="https://greasyfork.org/fr/scripts/514909-oglight/code" target="_blank">¡Empiece a utilizar OGLight!</a>
                     <br><i>(OGLight no es obligatorio, pero se recomienda)</i>',
 "oglight_activity_planning" => '<h3>Perfil de actividad dentro del juego (ver OGL)</h3>El <b>gráfico de actividad OGL/PTRE se muestra directamente dentro del juego</b>.<br><br>El botón PTRE (en el panel fijado de OGL) mostrará:<ul ><li>la información PTRE del objetivo</li><li>el perfil de actividad</li><li>un enlace al perfil PTRE</li><li>un enlace al mejor informe</li></ul>',
-"ptre_activity_graph_short" => '<h3>Perfil de actividad detallado</h3>En el sitio web de PTRE, puede tener acceso a un perfil de actividad detallado, como por ejemplo:<ul><li><b>filtrar solo las actividades principales del planeta</li><li>filtrar semana / semana -fin</li><li>filtrar solo espías ennemis (contraespías)</li></ul></b>',
+"ptre_activity_graph_short" => '<h3>Perfil de actividad detallado (1-60 min)</h3>En el sitio web de PTRE, tienes acceso a un perfil de actividad detallado con las siguientes funciones:<ul><li><b>página a pantalla completa</b></li><li><b>ventana de tiempo de 1 a 60 minutos</b></li><li><b>contraespionajes</b></li><li><b>campos de escombros</b></li><li><b>arrastrar y soltar</b></li><li><b>información detallada al pasar el ratón</b></li></ul>',
 "oglight_settings" => '<h3>Configuración de OGLight</h3>Ingrese su clave de equipo (TM-XXXX) en la configuración de OGLight.',
 "meta_team" => '<h3>Coalición</h3>Una coalición permite <b>dos equipos PTRE compartir todas sus actividades dentro del juego e información de galaxias (como planetas móviles).</b><br><br><i>(Los informes de espionaje no se compartirán. )</i>',
 "ptre_profile" => 'En la página de perfil de PTRE, encontrará:<ul><li>el mejor informe disponible</li><li>ubicaciones de planetas</li><li>gráfico de actividad</li><li>todos los informes de espionaje</li></ul>',
@@ -79,28 +73,46 @@
 "oglight_sync_planets" => '<h3>Sincronización planeta/luna a través de PTRE</h3>
                 <b>PTRE/OGL sincroniza información de galaxias (coordenadas) entre los usuarios de PTRE Coalition.</b><br><br>Para demostrar esta característica: si Arthur encuentra la luna móvil de Valentin en la galaxia, todos los miembros de la Coalición (y el Equipo) de Arthur podrán ver el móvil de Valentin cuando muestren las coordenadas OGL (incluso si nunca vieron el móvil de Valentin).',
 "galaxy_event_explorer" => '<h3>Galaxy Event Explorer</h3><b>¡Sigue lo que sucede dentro del juego!</b><br>Esta función combina datos de la API pública (como en MMORPG) <b>con datos enviados por OGLight e Infinity</b> . Los datos se actualizan cuando navegas por la galaxia y se comparten con tus compañeros de equipo.<br><br><a href="/?page=galaxy_event_explorer">PRUEBA EL EXPLORADOR DE EVENTOS DE GALAXY</a>',
+"space_explorer" => '<h3>Space Explorer</h3><b>¡Ver los eventos de la galaxia en un mapa!</b><br>Space Explorer muestra los mismos eventos en vivo que Galaxy Event Explorer, pero de forma geográfica: una fila por galaxia, sistemas agrupados en losetas clicables. Detecta zonas calientes de un vistazo, abre los detalles en un modal.<br><br><a href="/?page=space_explorer">PROBAR SPACE EXPLORER</a>',
 "oglight_versus_infinity_1" => '<h3>Compatibilidad de herramientas: OGLight VS OGame Infinity</h3><br>PTRE está completamente integrado en OGLight.<br><br>En el lado de OGame Infinity (una bifurcación de OGLight): faltan algunas funciones, pero aún puedes usar la principal. características.<br><br>',
-"oglight_versus_infinity_2" => '<table class="main_tab" style="margin-bottom: 20px;" border="1" width="90%"><tr><td align="center"><b>Característica de herramienta</b></td><td align="center" width="150px"><span class="status_positif">OGLight</span></td><td align="center" width="150px"><b>Infinity</b></td><td align="center" width="150px"><b>EasyPTRE</b><br><a href="https://openuserjs.org/scripts/GeGe_GM/EasyPTRE" target="_blank">Instalar</a></td></tr>
-        <tr><td><img src="/img/ogame/mini/ship_210.png" width="20px"> [<a href="#splash_oglight">detalles</a>] Guardar informes de espionaje en PTRE</td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td></tr>
-        <tr><td><img src="/img/discord-logo.png" width="20px"> [<a href="#ptre_example">detalles</a>] Llevando los informes de espionaje a discord</td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td></tr>
-        <tr><td><img src="/img/ogame/rank_military.png" width="20px"> [<a href="#oglight_activity_planning">detalles</a>] Mostrando el mejor informe de espionaje de PTRE dentro del juego</td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td></tr>
-        <tr><td><img src="/img/ogame/rank_defense.png" width="20px"> [<a href="#splash_oglight">detalles</a>] Sfinalizar las actividades del jugador en PTRE</td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td></tr>
-        <tr><td><img src="/img/ogame/research_106.png" width="20px"> [<a href="#oglight_import_spy_report_acti">detalles</a>] Envío de mensajes de contraespionaje a la base de datos de actividades</td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td></tr>
-        <tr><td><img src="/img/ogame/research_108.png" width="20px"> [<a href="#oglight_activity_planning">detalles</a>] Mostrando gráfico de actividad</td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_negatif">NO</span></td></tr>
-        <tr><td><img src="/img/ogame/planet_9.png" width="20px"> [<a href="#oglight_sync_planets">detalles</a>] Detectar y enviar nuevos planetas/lunas a la base de datos del Equipo</td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_negatif">NO</span></td></tr>
-        <tr><td><img src="/img/ogame/moon_3.gif" width="20px"> [<a href="#oglight_sync_planets">detalles</a>] Sincronización dentro del juego de nuevos planetas/lunas de PTRE</td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_negatif">NO</span></td><td align="center"><span class="status_negatif">NO</span></td></tr>
-        <tr><td><img src="/img/ogame/player.png" width="20px"> [<a href="#ptre_target_list">detalles</a>] Sincronización de los objetivos del Equipo (targets)</td><td align="center"><span class="status_positif">SÍ</span></td><td align="center"><span class="status_negatif">NO</span></td><td align="center"><span class="status_positif">SÍ</span></td></tr>
-        <tr><td><img src="/img/ogame/building_42.png" width="20px"> [<a href="#easyptre">details</a>] Friends & Phalanx (Amigas cercanas y falange)</td><td align="center"><span class="status_negatif">NO</span></td><td align="center"><span class="status_negatif">NO</span></td><td align="center"><span class="status_positif">SÍ</span></td></tr>
-        <tr><td><img src="/img/ogame/general.png" width="20px"> [<a href="#easyptre">details</a>] Mostrar Galaxy Event Explorer events ingame</td><td align="center"><span class="status_negatif">NO</span></td><td align="center"><span class="status_negatif">NO</span></td><td align="center"><span class="status_positif">SÍ</span></td></tr>
-        <tr><td><img src="/img/ogame/lf_human.png" width="20px"> [<a href="#easyptre">details</a>] Investigaciones y sincronización de Lifeform con PTRE</td><td align="center"><span class="status_negatif">NO</span></td><td align="center"><span class="status_negatif">NO</span></td><td align="center"><span class="status_positif">SÍ</span></td></tr></table>',
+"orion_anomalies" => '<h3>Orion: entorno de las anomalías</h3>Con <a href="https://openuserjs.org/scripts/GeGe_GM/EasyPTRE" target="_blank">EasyPTRE</a>, <b>cada anomalía Orion muestra una insignia danger / warning / safe</b> (escáner y misiones) según la presencia de jugadores del top militar en el sistema o cerca.<br><br>Pasa el ratón o haz clic en la insignia para abrir la Orion Box:<ul><li>el propietario de la posición</li><li>los jugadores del sistema</li><li>el top militar alrededor</li></ul>Tus aliados (tú, tu alianza, tu Team PTRE) no cuentan como peligro. El <span style="color:var(--clr-danger)">(!)</span> indica un cambio de planeta reciente visto por tu Team.',
+"orion_helper" => '<h3>Orion Helper</h3><b>Optimiza tus ganancias Orion</b> directamente en el juego:<ul><li>insignia MSU por Litio en cada misión, coloreada según tu objetivo</li><li>insignias Objeto Premium, Litio y Naves aleatorias</li><li>misiones ordenadas por MSU/Li o por MSU, entregas primero</li><li>naves de carga necesarias en las misiones de entrega</li></ul><i>(Se puede desactivar en los ajustes de EasyPTRE.)</i>',
+"orion_simulator_helper" => '<h3>Simulator Helper</h3>En el simulador de combate de las oleadas Orion, <b>conserva un solo tipo de nave</b> de tu flota cargada, con la cantidad elegida.<br><br>Ideal para probar flotas de un solo tipo de nave (full GC, full EDLM, etc).',
 'easyptre' => '<h3>EasyPTRE</h3><b>Si eres usuario PTRE</b>, puedes instalar <a href="https://openuserjs.org/scripts/GeGe_GM/EasyPTRE" target="_blank">EasyPTRE</a>.<br><br>Es una herramienta tolerada que proporciona especial funciones de PTRE para AGR, OGL, OGI.',
-'easyptre_friends_phalanx' => '<h3>Friends & Phalanx</h3>EasyPTRE proporciona información sobre tu área, como posiciones de amigos, falange y últimos eventos de Galaxy Event Explorer, directamente en el juego.',
+"easyptre_friends_phalanx" => '<h3>Friends & Phalanx</h3>Directamente en el juego, EasyPTRE localiza <b>a tus amigos más cercanos y sus falanges</b> alrededor de tu posición.<br><br>Ideal para saber qué aliado puede usar su falange sobre un objetivo cerca de ti.',
 "splash_position_8_finder" => '<h3>Buscador de posición 8</h3>
                                        <a href="/?page=position_8_finder">Una herramienta sencilla</a> para encontrar fácilmente el lugar que necesitas en tu universo.<br><br>Simplemente selecciona el lugar que deseas y explora los sistemas gratuitos...',
-"oglight_sync_targets" => '<h3>Targets sync</h3>Sync targets over your Team.<br>Thoses targets will be available to activity tracking, data sharing and highlighted in galaxy.',
-"ptre_lifeforms_support" => '<h3>Lifeforms support</h3>PTRE supports Lifeforms: buildings, researchs, bonuses.',
-"ptre_moonbreak" => '<h3>Moonbreak calculator</h3>PTRE give you the right number of DS needed to get a 100% moonbreak.',
-"ptre_target_list" => '<h3>Ingame target list management</h3>Via PTRE website, manage targets you want to push ingame to your teammates. Thoses targets will be synced for activity tracking and highlighted in galaxy.',
-"galaxy_notification" => '<h3>Galaxy notifications</h3>Get notifications overs Discord about what is going on ingame. New moons created, player leaving positions, etc.<br><br>You may click on link to display Galaxy Event Explorer.',
-"ptre_auto_channel" => '<h3>Discord multi-universe</h3>If your Team is playing on several universes, you may use this setting to get clean notifications. Create channel alike the screenshot and type "!ptre !autochannel" on Discord to enable the feature.',
-"splash_compatibility_table_title" => 'Tools compatibility table'];
+"oglight_sync_targets" => '<h3>Sincronización de objetivos</h3>Sincroniza tus objetivos con tu equipo.<br>Estos objetivos se usan para el seguimiento de actividad, se comparten y se destacan en la galaxia.',
+"ptre_lifeforms_support" => '<h3>Soporte de Formas de Vida</h3>PTRE soporta las Formas de Vida: edificios, investigaciones y bonificaciones.',
+"ptre_moonbreak" => '<h3>Calculadora de destrucción de lunas</h3>PTRE te da el número exacto de Estrellas de la Muerte necesarias para destruir una luna al 100%.',
+"ptre_target_list" => '<h3>Gestión de la lista de objetivos del juego</h3>Desde el sitio web de PTRE, gestiona los objetivos que quieres enviar al juego a tus compañeros de equipo. Estos objetivos se sincronizan para el seguimiento de actividad y se destacan en la galaxia.',
+"galaxy_notification" => '<h3>Notificaciones de galaxia</h3>Recibe en Discord notificaciones de lo que pasa en el juego: nuevas lunas, jugadores que abandonan posiciones, etc.<br><br>Haz clic en el enlace para abrir el Galaxy Event Explorer.',
+"ptre_auto_channel" => '<h3>Discord multiuniverso</h3>Si tu equipo juega en varios universos, PTRE puede enviar las notificaciones de cada universo a sus propios canales:<ul><li><b>canales por defecto</b> (nombres libres): por ejemplo <code>ptre-reports</code>, <code>ptre-galaxy</code> y <code>ptre-fights</code></li><li><b>canales por universo</b> (nombres exactos): por ejemplo <code>ptre-es-123</code>, <code>ptre-es-123-gala</code> y <code>ptre-es-123-fights</code></li></ul>Crea tus canales como en la imagen y luego escribe <b>/ptre-config</b> (o <b>!ptre !config</b>) en Discord para activar el modo multiuniverso.<br><br><a href="/?page=discord_integration">Guía completa de configuración de Discord</a>',
+"splash_lead" => "Guarda, comparte y aprovecha tus informes de espionaje de OGame con tu equipo, desde Discord, OGLight, OGame Infinity o EasyPTRE.",
+"splash_cta_team" => "Crear tu equipo",
+"splash_cta_easyptre" => "Instalar EasyPTRE",
+"splash_cta_bot" => "Invitar al bot de Discord",
+"splash_nav_compatibility" => "Compatibilidad",
+"splash_show_more" => "Ver todas las funciones",
+"easyptre_gee" => '<h3>Galaxy Event Explorer en el juego</h3>Los <b>eventos de galaxia de tu equipo</b> (nuevas lunas, jugadores que abandonan planetas, etc) mostrados <b>directamente en el juego</b>, en un mapa de tu galaxia.<br><br>Los mismos datos que el <a href="/?page=galaxy_event_explorer">Galaxy Event Explorer</a> del sitio, sin salir de OGame.',
+"easyptre_popup" => '<h3>Galaxy Pop-up</h3>Haz clic en el icono PTRE de un jugador en la galaxia para ver:<ul><li>su información PTRE y los cambios recientes de la posición</li><li>los últimos eventos de galaxia</li><li>las notas compartidas con tu equipo</li><li>la evolución de sus puntos y clasificaciones</li></ul>Tus objetivos se destacan en la galaxia, con una lista <b>Do Not Probe</b> sincronizada con tu equipo.',
+"easyptre_agr" => '<h3>EasyPTRE con AGR</h3>Si juegas con AGR, EasyPTRE aporta las funciones básicas de PTRE:<ul><li>guardar los informes en tu equipo y enviarlos a Discord</li><li>enviar las actividades del juego y los contraespionajes</li><li>seguimiento de los eventos de galaxia (con notificaciones de Discord)</li><li>flota del jugador (mejor informe) directamente en el juego</li><li>compartir objetivos con tu equipo</li></ul>',
+"splash_compatibility_table_title" => 'Tabla de compatibilidad de herramientas',
+// Tools compatibility table (pages/splash.php)
+"compat_feature" => 'Característica de herramienta',
+"compat_install" => 'Instalar',
+"compat_details" => 'detalles',
+"compat_yes" => 'SÍ',
+"compat_no" => 'NO',
+"compat_spy_reports" => 'Guardar informes de espionaje en PTRE',
+"compat_discord" => 'Llevando los informes de espionaje a Discord',
+"compat_best_report" => 'Mostrando el mejor informe de espionaje de PTRE dentro del juego',
+"compat_activities" => 'Enviar actividades del jugador a PTRE',
+"compat_counter_spy" => 'Envío de mensajes de contraespionaje a la base de datos de actividades',
+"compat_activity_graph" => 'Mostrando gráfico de actividad',
+"compat_galaxy_push" => 'Detectar y enviar nuevos planetas/lunas a la base de datos del Equipo',
+"compat_galaxy_sync" => 'Sincronización dentro del juego de nuevos planetas/lunas de PTRE',
+"compat_targets" => 'Sincronización de los objetivos del Equipo (targets)',
+"compat_friends_phalanx" => 'Friends &amp; Phalanx (amigos cercanos y nivel de falange)',
+"compat_gee" => 'Mostrar Galaxy Event Explorer events ingame',
+"compat_lifeforms" => 'Investigaciones y sincronización de Lifeform con PTRE'];

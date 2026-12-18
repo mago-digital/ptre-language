@@ -1,0 +1,42 @@
+<?php
+
+    // Texts of pages/search.php, same keys in fr / en / es / br
+    $lang_search = [
+        "search_simple_search_title" => "Pesquisa simples",
+        "search_simple_search_intro" => "Pesquise os relatórios de espionagem de um jogador por nick / apelido / nome:",
+        "search_simple_search_ex" => "Por exemplo, se você digitar \"fou\", vai obter os relatórios de Lefou e de Fougasse.",
+        "search_simple_placeholder" => "Nick, apelido ou nome (mínimo 3 caracteres)",
+        "search_simple_button" => "Pesquisar",
+        "search_advanced_search_title" => "Pesquisa avançada",
+        "search_advanced_search_intro" => "Pesquisa entre os relatórios públicos e os relatórios do seu Time no universo selecionado. Altere <b>pelo menos um critério</b>, os outros podem ficar como estão.",
+        "search_no_universe" => "Selecione um universo no menu para fazer uma pesquisa avançada.",
+        "search_galaxy" => "Galáxia",
+        "search_systems" => "Sistemas",
+        "search_position_type" => "Tipo de posição",
+        "search_all" => "Todos",
+        "search_planet" => "Planeta",
+        "search_moon" => "Lua",
+        "search_age" => "Idade máxima (dias)",
+        "search_techno" => "Tecnologias",
+        "search_techno_any" => "Tanto faz",
+        "search_techno_yes" => "Com tecnologias",
+        "search_fleet_points" => "Pontos de frota",
+        "search_def_points" => "Pontos de defesa",
+        "search_min" => "Mín",
+        "search_max" => "Máx",
+        "search_empty_hint" => "Deixe vazio para não filtrar",
+        "search_order" => "Ordenar por",
+        "search_order_date" => "Data",
+        "search_order_coords" => "Coordenadas",
+        "search_order_alias" => "Apelido",
+        "search_order_fleet" => "Pontos de frota",
+        "search_order_def" => "Pontos de defesa",
+        "search_order_resources" => "Recursos",
+        "search_button" => "Pesquisar",
+        "search_reset" => "Limpar",
+        "search_results" => "{nb} resultado(s)",
+        "search_limit" => "Apenas os {max} primeiros resultados são exibidos: refine a sua pesquisa.",
+        "search_error" => "Nenhum critério: altere pelo menos um critério para pesquisar.",
+    ];
+
+?>

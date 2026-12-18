@@ -1,23 +1,43 @@
 <?php
 
-    $lang_discord_integration = ["discord_integration_title" => "<h2>PTRE / Discord Setup</h2>",
-"discord_integration_intro" => '<center><b>This action allows PTRE bot to fetch and save all spy reports posted into your Discord server.</b></center><br><br>',
-"discord_integration_not_connected" => 'You need to be connected as administrator (creator) to get your Discord association key.<br>You need to connect Discord to your Teams.</span><br><br><a href="/?page=team">Connect | Create Team</a>',
-"discord_integration_steps_part1" => '<h3>Integration steps:</h3><ol>
-        <li><b></span><a href="/?page=team">Create a team</a>. Save ADMIN key and give TEAM key to your mates.</b></li>
-        <li><b>Invit the PTRE bot to your Discord server</b> by <b>conecting yourself to Discord</b> in your browser and follow the <a href="https://discordapp.com/oauth2/authorize?&client_id=512294332058042388&scope=bot" target="_blank">link to invit PTRE bot</a>.<br>(PTRE bot does NOT need any administrator rights).</li>
-        <li><b>Configure bot\'s access</b>: Add bot to chan where you want it to detect spy reports.<br>(<i>You may also create a "<b>paye-ton-re</b>" channel and invit it only in this channel</i>).</li>
-        <li>Into a PTRE channel, <b>copy the WO key</b> ',
-"discord_integration_steps_part2" => 'to match your Discord server with your team.</b>.<br>If you get a message saying "<i>Association done.</i>" its all fine !</li>
-        <li><b>Copy a spy report API key into Discord.</b> It should be imported into your PTRE Team.</li>
-        <li>Add a default universe with the command <b>!ptre !default [country]-[universe_id]</b>.</li>
-        <li>Check the help: <b>!ptre</b></li>
-        </ol>
-        <br><br><h3>Notes:</h3>
-        <ul><li>If you dont do the match between your Discord server and your Team, all reports posted will be public (as PTRE bot will not know to what team associate it).</li>
-        <li><b>A Discord server can only be associated to one single Team</b> (your team).</li>
-        <li>But, <b>several Discord servers can be associated to same PTRE Team</b> (your Discord server + your mate\'s one, for instance). You only need to copy the same WO key on each Discord servers</li>
-        <li>You may change the Team associated to a Discord server (by copying a new WO key)</li>
-        <li><a href="/?page=privacy">Privacy Policy</a></li>
-        </ul>',
-"discord_integration_copy_key" => "Copy this key into Discord: "];
+    // Texts of the discord_integration page (pages/discord_integration.php) only
+    $lang_discord_integration = [
+"title" => "Set up PTRE on Discord",
+"intro" => "The PTRE bot imports the spy reports posted on your Discord into your team and posts notifications there: spy reports pushed by OGLight / Infinity / EasyPTRE, galaxy events and fights (Expedetector). Pick the path matching your Discord and follow the steps.",
+"prereq_title" => "Before you start",
+"prereq_text" => "You need a <a href='/?page=team'>PTRE team</a> and its <b>WO key</b> (<code>wo-xxxx-xxxx-xxxx-xxxx</code>): it links your Discord to your team.",
+"prereq_not_connected" => "Log in as team admin (or creator) to display your WO key: <a href='/?page=team'>log in / create a team</a>.",
+"prereq_key" => "Team WO key",
+"prereq_key_note" => "The WO key changes after each link: reload this page to get the new one.",
+"copy" => "Copy",
+"copied" => "Copied!",
+"paths_title" => "Pick your path",
+"single_title" => "Classic Discord (one universe)",
+"single_desc" => "Your team plays one universe on this Discord: one channel per notification type.",
+"multi_title" => "Multi-universe Discord (auto-channel)",
+"multi_desc" => "Your team plays several universes on this Discord: one channel per universe and per notification type.",
+"step_invite_title" => "Invite the PTRE bot",
+"step_invite_text" => "Log in to Discord in your browser and <a href='%s' target='_blank' rel='noopener'><b>invite the PTRE bot</b></a> to your server. It does not need administrator rights.",
+"step_channels_title" => "Create the channels",
+"single_channels_text" => "<p>Create one channel per notification type, for instance <code>ptre-reports</code> (spy reports), <code>ptre-galaxy</code> (galaxy) and <code>ptre-fights</code> (fights).</p><p><b>The names of these channels do not matter</b>: you will select them in the form. The bot must be able to <b>view the channel, send messages and embed links</b> there.</p>",
+"multi_channels_text" => "<p><b>Default channels</b> (free names, you will select them in the form): for instance <code>ptre-reports</code>, <code>ptre-galaxy</code> and <code>ptre-fights</code>. They receive the notifications of universes without a dedicated channel.</p><p><b>Per-universe channels</b> (<b>exact</b> names): for each universe, <code>ptre-&lt;country&gt;-&lt;universe&gt;</code>, <code>…-gala</code> and <code>…-fights</code>, for instance <code>ptre-en-1</code>, <code>ptre-en-1-gala</code> and <code>ptre-en-1-fights</code>.</p><p>The bot must be able to <b>view these channels, send messages and embed links</b> there.</p>",
+"step_run_title" => "Run the configuration",
+"step_run_text" => "Type <code>/ptre-config</code> (or <code>!ptre !config</code>) in a channel where the bot is. The form is only displayed to you.",
+"step_form1_title" => "Step 1: team, universe and spy reports",
+"single_form1_text" => "🔑 button: paste your <b>WO key</b>. Select the <b>bot language</b>, your <b>default universe</b> and your <b>spy reports channel</b> (e.g. <code>ptre-reports</code>).",
+"multi_form1_text" => "🔑 button: paste your <b>WO key</b>. Select the <b>bot language</b>, your <b>main universe</b> as default universe, and your default spy reports channel (e.g. <code>ptre-reports</code>).",
+"step_form23_title" => "Steps 2 and 3: galaxy and fights",
+"single_form23_text" => "Select your galaxy channel (e.g. <code>ptre-galaxy</code>) and the minimum rank, then your fights channel (e.g. <code>ptre-fights</code>). Leave empty to disable.",
+"multi_form23_text" => "Select your default galaxy (with the minimum rank) and fights channels (e.g. <code>ptre-galaxy</code> and <code>ptre-fights</code>): they enable these notifications and are used as fallback channels.",
+"step_auto_title" => "Step 4: multi-universe (auto-channel)",
+"single_auto_text" => "Select <b>Disabled</b>.",
+"multi_auto_text" => "Select <b>Enabled</b>. The bot lists the channels expected for your universes: ✅ exists, ⚠️ the bot cannot post there, ❌ to create.",
+"step_test_title" => "Step 5: test and save",
+"single_test_text" => "Select <b>Yes</b> to get a test notification in each channel, then click <b>Save</b>. A summary is posted in the channel.",
+"multi_test_text" => "Select <b>Yes</b>: two test notifications per type (default universe and another universe) check that each one reaches the right channel. Click <b>Save</b>.",
+"step_check_title" => "Check",
+"single_check_text" => "Type <code>!ptre</code> to display the configuration, then paste a spy report API key to test the import. Help: <code>!ptre !help</code>.",
+"multi_check_text" => "Type <code>!ptre</code> to display the configuration. In a <code>ptre-en-1</code> channel, commands (<code>!ptre !last</code>, search…) are filtered on that universe. Help: <code>!ptre !help</code>.",
+"notes_title" => "Good to know",
+"notes_list" => "<ul><li>Spy reports posted on a linked Discord are <b>private to your team</b>. Without a link, they are public.</li><li>A Discord server is linked to <b>one team only</b>, but several Discord servers can use the same team (yours and your allies', for instance).</li><li>To change team, run <code>/ptre-config</code> again with the WO key of the new team (or paste it in a channel).</li><li>Edit the configuration at any time with <code>/ptre-config</code>.</li><li><a href='/?page=privacy'>Privacy policy</a> - <a href='/?page=terms'>Terms of use</a> - <a href='https://discord.gg/WsJGC9G' target='_blank' rel='noopener'>Official PTRE Discord</a></li></ul>",
+];

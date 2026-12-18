@@ -15,13 +15,17 @@ Your spy reports will be shared only with your team mates. PTRE can also create 
 
 This repository contains PTRE languages files.
 At the moment, PTRE is available in:
-- English
-- French
-- Spanish (thanks to CamiOx)
+- English (`en`)
+- French (`fr`)
+- Spanish (`es`, thanks to CamiOx)
+- Brazilian Portuguese (`br`)
+
+Each folder contains one file per website page (`<lang>.php` for common texts, `<lang>-<page>.php` for a page).
+Keep the keys, the HTML tags and the `%s` / `{placeholders}` of the English files.
 
 ## Contribution
 
-Feel free to traduce PTRE into your language. Just copy the `en` folder to your language (like `de`) and edit its content.
+Feel free to traduce PTRE into your language. Just copy the `en` folder to your language (like `de`), rename its files (`de.php`, `de-team.php`...) and edit their content.
 
 # Contact
 

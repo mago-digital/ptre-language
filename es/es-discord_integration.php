@@ -1,23 +1,43 @@
 <?php
 
-    $lang_discord_integration = ["discord_integration_title" => "<h2>PTRE / Configuración de discord</h2>",
-"discord_integration_intro" => '<center><b>Esta acción permite al bot PTRE buscar y guardar todos los informes de espionaje publicados en tu servidor de Discord.</b></center><br><br>',
-"discord_integration_not_connected" => 'Debes estar conectado como administrador (creador) para obtener tu clave de asociación de Discord.<br>Necesitas conectar Discord a tus equipos.</span><br><br><a href="/?page=team">Conectar | Crear equipo</a>',
-"discord_integration_steps_part1" => '<h3>Pasos de integración:</h3><ol>
-        <li><b></span><a href="/?page=team">Crear un equipo</a>. Guarde la clave ADMIN y da la clave de EQUIPO a tus compañeros.</b></li>
-        <li><b>Invita al bot PTRE a tu servidor de Discord</b>  <b>conectate a Discord</b> en tu navegador y usa el <a href="https://discordapp.com/oauth2/authorize?&client_id=512294332058042388&scope=bot" target="_blank">enlace para invitar al bot PTRE</a>.<br>(El bot PTRE NO necesita ningún derecho de administrador).</li>
-        <li><b>Configurar el acceso del bot</b>: Agrega un bot al canal donde quieras que detecte informes de espionaje.<br>(<i>También puedes crear un "<b>paye-ton-re</b>" canal e invitarlo solo en este canal</i>).</li>
-        <li>En un canal PTRE, <b>copiar la clave WO</b> ',
-"discord_integration_steps_part2" => 'para hacer coincidir tu servidor de Discord con tu equipo.</b>.<br>Si recibes un mensaje que dice "<i>Asociación hecha.</i>" Todo está bien !</li>
-        <li><b>Copia una clave API de informe de espionaje en Discord.</b> Debe importarse a su equipo PTRE..</li>
-        <li>Agregua un universo predeterminado con el comando <b>!ptre !default [pais]-[universo_id]</b>.</li>
-        <li>Consulta la ayuda: <b>!ptre</b></li>
-        </ol>
-        <br><br><h3>Notas:</h3>
-        <ul><li>Si no realizas la coincidencia entre tu servidor de Discord y tu equipo, todos los informes publicados serán públicos (ya que el bot PTRE no sabrá a qué equipo asociarlo).</li>
-        <li><b>Un servidor de Discord solo puede asociarse a un único equipo</b> (Tu equipo).</li>
-        <li>Pero, <b>Se pueden asociar varios servidores de Discord al mismo equipo PTRE.</b> (tu servidor de Discord + el de tu amigo, por ejemplo). Solo necesitas copiar la misma clave WO en cada servidor de Discord</li>
-        <li>Puedes cambiar el equipo asociado a un servidor de Discord (copiando una nueva clave WO)</li>
-        <li><a href="/?page=privacy">política de privacidad</a></li>
-        </ul>',
-"discord_integration_copy_key" => "Copia esta clave en Discord: "];
+    // Texts of the discord_integration page (pages/discord_integration.php) only
+    $lang_discord_integration = [
+"title" => "Configurar PTRE en Discord",
+"intro" => "El bot PTRE importa en tu equipo los informes de espionaje publicados en tu Discord y publica allí las notificaciones: informes enviados por OGLight / Infinity / EasyPTRE, eventos de galaxia y combates (Expedetector). Elige el recorrido que corresponde a tu Discord y sigue los pasos.",
+"prereq_title" => "Antes de empezar",
+"prereq_text" => "Necesitas un <a href='/?page=team'>equipo PTRE</a> y su <b>clave WO</b> (<code>wo-xxxx-xxxx-xxxx-xxxx</code>): es la que vincula tu Discord con tu equipo.",
+"prereq_not_connected" => "Conéctate como administrador (o creador) del equipo para mostrar tu clave WO: <a href='/?page=team'>conectarse / crear un equipo</a>.",
+"prereq_key" => "Clave WO del equipo",
+"prereq_key_note" => "La clave WO cambia tras cada vinculación: recarga esta página para obtener la nueva.",
+"copy" => "Copiar",
+"copied" => "¡Copiado!",
+"paths_title" => "Elige tu recorrido",
+"single_title" => "Discord clásico (un solo universo)",
+"single_desc" => "Tu equipo juega un solo universo en este Discord: un canal por tipo de notificación.",
+"multi_title" => "Discord multi-universo (auto-channel)",
+"multi_desc" => "Tu equipo juega varios universos en este Discord: un canal por universo y por tipo de notificación.",
+"step_invite_title" => "Invitar al bot PTRE",
+"step_invite_text" => "Conéctate a Discord en tu navegador e <a href='%s' target='_blank' rel='noopener'><b>invita al bot PTRE</b></a> a tu servidor. No necesita derechos de administrador.",
+"step_channels_title" => "Crear los canales",
+"single_channels_text" => "<p>Crea un canal por tipo de notificación, por ejemplo <code>ptre-reports</code> (informes), <code>ptre-galaxy</code> (galaxia) y <code>ptre-fights</code> (combates).</p><p><b>Los nombres de estos canales no importan</b>: los elegirás en el formulario. El bot debe poder <b>ver el canal, enviar mensajes e insertar enlaces</b>.</p>",
+"multi_channels_text" => "<p><b>Canales por defecto</b> (nombres libres, los elegirás en el formulario): por ejemplo <code>ptre-reports</code>, <code>ptre-galaxy</code> y <code>ptre-fights</code>. Reciben las notificaciones de los universos sin canal dedicado.</p><p><b>Canales por universo</b> (nombres <b>exactos</b>): para cada universo, <code>ptre-&lt;país&gt;-&lt;universo&gt;</code>, <code>…-gala</code> y <code>…-fights</code>, por ejemplo <code>ptre-es-123</code>, <code>ptre-es-123-gala</code> y <code>ptre-es-123-fights</code>.</p><p>El bot debe poder <b>ver estos canales, enviar mensajes e insertar enlaces</b>.</p>",
+"step_run_title" => "Lanzar la configuración",
+"step_run_text" => "Escribe <code>/ptre-config</code> (o <code>!ptre !config</code>) en un canal donde esté el bot. El formulario solo se muestra para ti.",
+"step_form1_title" => "Paso 1: equipo, universo e informes",
+"single_form1_text" => "Botón 🔑: pega tu <b>clave WO</b>. Elige el <b>idioma del bot</b>, tu <b>universo por defecto</b> y tu <b>canal de informes</b> (p. ej. <code>ptre-reports</code>).",
+"multi_form1_text" => "Botón 🔑: pega tu <b>clave WO</b>. Elige el <b>idioma del bot</b>, tu <b>universo principal</b> como universo por defecto y tu canal de informes por defecto (p. ej. <code>ptre-reports</code>).",
+"step_form23_title" => "Pasos 2 y 3: galaxia y combates",
+"single_form23_text" => "Elige tu canal de galaxia (p. ej. <code>ptre-galaxy</code>) y la clasificación mínima, y luego tu canal de combates (p. ej. <code>ptre-fights</code>). Déjalo vacío para desactivar.",
+"multi_form23_text" => "Elige tus canales de galaxia (con la clasificación mínima) y de combates por defecto (p. ej. <code>ptre-galaxy</code> y <code>ptre-fights</code>): activan estas notificaciones y sirven de canales de respaldo.",
+"step_auto_title" => "Paso 4: multi-universo (auto-channel)",
+"single_auto_text" => "Elige <b>Desactivado</b>.",
+"multi_auto_text" => "Elige <b>Activado</b>. El bot muestra los canales esperados para tus universos: ✅ existe, ⚠️ el bot no puede publicar ahí, ❌ a crear.",
+"step_test_title" => "Paso 5: prueba y guardado",
+"single_test_text" => "Elige <b>Sí</b> para recibir una notificación de prueba en cada canal y haz clic en <b>Guardar</b>. Se publica un resumen en el canal.",
+"multi_test_text" => "Elige <b>Sí</b>: dos notificaciones de prueba por tipo (universo por defecto y otro universo) comprueban que cada una llega al canal correcto. Haz clic en <b>Guardar</b>.",
+"step_check_title" => "Comprobar",
+"single_check_text" => "Escribe <code>!ptre</code> para mostrar la configuración y pega una clave API de informe para probar la importación. Ayuda: <code>!ptre !help</code>.",
+"multi_check_text" => "Escribe <code>!ptre</code> para mostrar la configuración. En un canal <code>ptre-es-123</code>, los comandos (<code>!ptre !last</code>, búsqueda…) se filtran en ese universo. Ayuda: <code>!ptre !help</code>.",
+"notes_title" => "Conviene saber",
+"notes_list" => "<ul><li>Los informes publicados en un Discord vinculado son <b>privados para tu equipo</b>. Sin vinculación, son públicos.</li><li>Un servidor de Discord se vincula a <b>un solo equipo</b>, pero varios servidores de Discord pueden usar el mismo equipo (el tuyo y el de tus aliados, por ejemplo).</li><li>Para cambiar de equipo, vuelve a lanzar <code>/ptre-config</code> con la clave WO del nuevo equipo (o pégala en un canal).</li><li>Modifica la configuración en cualquier momento con <code>/ptre-config</code>.</li><li><a href='/?page=privacy'>Política de privacidad</a> - <a href='/?page=terms'>Condiciones de uso</a> - <a href='https://discord.gg/WsJGC9G' target='_blank' rel='noopener'>Discord oficial de PTRE</a></li></ul>",
+];
