@@ -1,0 +1,2 @@
+# Line endings: LF for every text file, whatever the editor or OS (binary files are detected automatically)
+* text=auto eol=lf
