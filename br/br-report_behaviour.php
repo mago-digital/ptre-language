@@ -48,7 +48,7 @@
         "copied" => "Link copiado!",
         "field_id" => "ID do caso",
         "field_status" => "Status",
-        "field_reported_at" => "Reportado em",
+        "field_reported_at" => "Desativado em",
         "field_universe" => "Universo",
         "field_event_time" => "Horário do evento",
         "field_position" => "Posição espionada",

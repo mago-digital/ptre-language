@@ -2,7 +2,7 @@
 
     // Brazilian Portuguese texts (br), same keys as en-discord_config.php
     $lang_discord_config = [
-        "intro" => "Clique no botão abaixo para configurar o PTRE neste Discord (chave WO, universo padrão, canais de relatórios de espionagem, galáxia e combates).",
+        "intro" => "Clique no botão abaixo para configurar o PTRE neste Discord (Chave WO, universo padrão, canais de relatórios de espionagem, galáxia e combates).",
         "open_button" => "Configurar o PTRE",
         "panel_title" => "⚙️ Configuração do PTRE",
         "step1" => "Etapa 1/5: time, universo e relatórios de espionagem",
@@ -35,7 +35,7 @@
         "test_gala" => "As notificações de galáxia deste universo serão postadas aqui. Exemplo:",
         "test_fights" => "As notificações de combate (Expedetector) deste universo serão postadas aqui.",
         "slash_hint" => "💡 Dica: `/ptre-config` abre este formulário direto. Se o comando não aparecer, um admin do servidor pode reautorizar o bot (ele continua no servidor e a configuração é mantida):",
-        "not_associated" => "⚠️ Este Discord não está associado a nenhum time PTRE: defina primeiro a sua chave WO (botão 🔑). Obtenha-a aqui: <https://ptre.chez.gg/?page=discord_integration>",
+        "not_associated" => "⚠️ Este Discord não está associado a nenhum time PTRE: defina primeiro a sua Chave WO (botão 🔑). Obtenha-a aqui: <https://ptre.chez.gg/?page=discord_integration>",
         "team" => "Time",
         "wo" => "Chave WO",
         "wo_set" => "válida (aplicada ao salvar), time ",
@@ -81,7 +81,7 @@
         "sum_wo_ok" => "Discord associado ao time ",
         "sum_wo_already" => "Discord já associado ao time ",
         "sum_wo_invalid" => "Chave WO inválida: nenhum time correspondente.",
-        "sum_wo_error" => "Erro ao associar a chave WO.",
+        "sum_wo_error" => "Erro ao associar a Chave WO.",
         "sum_xpd_subs" => "Combates: universo acompanhado ",
         "sum_xpd_subs_removed" => "outro(s) universo(s) removido(s)",
         "sum_footer" => "Alterar: `!ptre !config` - Ajuda: `!ptre !help`",

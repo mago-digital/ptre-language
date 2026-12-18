@@ -5,10 +5,10 @@
         "title" => "Configurar o PTRE no Discord",
         "intro" => "O bot do PTRE importa para o seu time os relatórios de espionagem postados no seu Discord e publica lá as notificações: relatórios enviados pelo OGLight / Infinity / EasyPTRE, eventos de galáxia e combates (Expedetector). Escolha o caminho que corresponde ao seu Discord e siga as etapas.",
         "prereq_title" => "Antes de começar",
-        "prereq_text" => "Você precisa de um <a href='/?page=team'>time PTRE</a> e da <b>chave WO</b> dele (<code>wo-xxxx-xxxx-xxxx-xxxx</code>): é ela que liga o seu Discord ao seu time.",
-        "prereq_not_connected" => "Conecte-se como admin (ou criador) do time para ver a sua chave WO: <a href='/?page=team'>conectar / criar um time</a>.",
+        "prereq_text" => "Você precisa de um <a href='/?page=team'>time PTRE</a> e da <b>Chave WO</b> dele (<code>wo-xxxx-xxxx-xxxx-xxxx</code>): é ela que liga o seu Discord ao seu time.",
+        "prereq_not_connected" => "Conecte-se como admin (ou criador) do time para ver a sua Chave WO: <a href='/?page=team'>conectar / criar um time</a>.",
         "prereq_key" => "Chave WO do time",
-        "prereq_key_note" => "A chave WO muda após cada associação: recarregue esta página para obter a nova.",
+        "prereq_key_note" => "A Chave WO muda após cada associação: recarregue esta página para obter a nova.",
         "copy" => "Copiar",
         "copied" => "Copiado!",
         "paths_title" => "Escolha o seu caminho",
@@ -24,8 +24,8 @@
         "step_run_title" => "Iniciar a configuração",
         "step_run_text" => "Digite <code>/ptre-config</code> (ou <code>!ptre !config</code>) em um canal onde o bot está. O formulário só aparece para você.",
         "step_form1_title" => "Etapa 1: time, universo e relatórios de espionagem",
-        "single_form1_text" => "Botão 🔑: cole a sua <b>chave WO</b>. Escolha o <b>idioma do bot</b>, o seu <b>universo padrão</b> e o seu <b>canal de relatórios de espionagem</b> (ex.: <code>ptre-reports</code>).",
-        "multi_form1_text" => "Botão 🔑: cole a sua <b>chave WO</b>. Escolha o <b>idioma do bot</b>, o seu <b>universo principal</b> como universo padrão e o seu canal padrão de relatórios de espionagem (ex.: <code>ptre-reports</code>).",
+        "single_form1_text" => "Botão 🔑: cole a sua <b>Chave WO</b>. Escolha o <b>idioma do bot</b>, o seu <b>universo padrão</b> e o seu <b>canal de relatórios de espionagem</b> (ex.: <code>ptre-reports</code>).",
+        "multi_form1_text" => "Botão 🔑: cole a sua <b>Chave WO</b>. Escolha o <b>idioma do bot</b>, o seu <b>universo principal</b> como universo padrão e o seu canal padrão de relatórios de espionagem (ex.: <code>ptre-reports</code>).",
         "step_form23_title" => "Etapas 2 e 3: galáxia e combates",
         "single_form23_text" => "Escolha o seu canal de galáxia (ex.: <code>ptre-galaxy</code>) e a posição mínima no ranking, depois o seu canal de combates (ex.: <code>ptre-fights</code>). Deixe vazio para desativar.",
         "multi_form23_text" => "Escolha os seus canais padrão de galáxia (com a posição mínima no ranking) e de combates (ex.: <code>ptre-galaxy</code> e <code>ptre-fights</code>): eles ativam essas notificações e servem de canais de reserva.",
@@ -39,7 +39,7 @@
         "single_check_text" => "Digite <code>!ptre</code> para ver a configuração e depois cole a chave API de um relatório de espionagem para testar a importação. Ajuda: <code>!ptre !help</code>.",
         "multi_check_text" => "Digite <code>!ptre</code> para ver a configuração. Em um canal <code>ptre-br-1</code>, os comandos (<code>!ptre !last</code>, pesquisa…) são filtrados por esse universo. Ajuda: <code>!ptre !help</code>.",
         "notes_title" => "Bom saber",
-        "notes_list" => "<ul><li>Os relatórios de espionagem postados em um Discord associado são <b>privados do seu time</b>. Sem associação, eles são públicos.</li><li>Um servidor Discord fica associado a <b>um só time</b>, mas vários servidores Discord podem usar o mesmo time (o seu e o dos seus aliados, por exemplo).</li><li>Para mudar de time, execute <code>/ptre-config</code> de novo com a chave WO do novo time (ou cole-a em um canal).</li><li>Altere a configuração quando quiser com <code>/ptre-config</code>.</li><li><a href='/?page=privacy'>Política de privacidade</a> - <a href='/?page=terms'>Termos de uso</a> - <a href='https://discord.gg/WsJGC9G' target='_blank' rel='noopener'>Discord oficial do PTRE</a></li></ul>",
+        "notes_list" => "<ul><li>Os relatórios de espionagem postados em um Discord associado são <b>privados do seu time</b>. Sem associação, eles são públicos.</li><li>Um servidor Discord fica associado a <b>um só time</b>, mas vários servidores Discord podem usar o mesmo time (o seu e o dos seus aliados, por exemplo).</li><li>Para mudar de time, execute <code>/ptre-config</code> de novo com a Chave WO do novo time (ou cole-a em um canal).</li><li>Altere a configuração quando quiser com <code>/ptre-config</code>.</li><li><a href='/?page=privacy'>Política de privacidade</a> - <a href='/?page=terms'>Termos de uso</a> - <a href='https://discord.gg/WsJGC9G' target='_blank' rel='noopener'>Discord oficial do PTRE</a></li></ul>",
     ];
 
 ?>
