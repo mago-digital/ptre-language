@@ -464,7 +464,7 @@
         "admin_key_dropped" => "Sua Chave de Admin não é mais válida (ela foi alterada): agora você está conectado como membro. Informe a nova Chave de Admin para recuperar o acesso admin.",
         "team_key_dropped" => "A chave do seu time atual não é mais válida (foi alterada por um admin do time): você foi desconectado apenas deste time. Peça a nova chave a um admin do time. Seus outros times continuam disponíveis.",
         "menu_link_discord" => "CONFIGURAR DISCORD",
-        "menu_link_search" => "PESQUISA",
+        "menu_link_search" => "BUSCA",
         "menu_link_options" => "OPÇÕES",
         "menu_link_lifeform_researchs" => "PESQUISAS DE FORMAS DE VIDA",
         "no_universe_selected" => "Nenhum universo selecionado",
