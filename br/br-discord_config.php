@@ -11,7 +11,7 @@
         "step4" => "Etapa 4/5: multi-universo (auto-channel)",
         "auto" => "Multi-universo (auto-channel)",
         "auto_ph" => "Ativar o modo multi-universo?",
-        "auto_enabled" => "Ativado",
+        "auto_enabled" => "Ativo",
         "auto_enabled_desc" => "Um canal por universo: ptre-xx-yyy, ptre-xx-yyy-gala, ptre-xx-yyy-fights",
         "auto_disabled" => "Desativado",
         "auto_disabled_desc" => "Todas as notificações nos canais escolhidos nas etapas anteriores",

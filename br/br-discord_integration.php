@@ -31,14 +31,14 @@
         "multi_form23_text" => "Escolha os seus canais padrão de galáxia (com a posição mínima no ranking) e de combates (ex.: <code>ptre-galaxy</code> e <code>ptre-fights</code>): eles ativam essas notificações e servem de canais de reserva.",
         "step_auto_title" => "Etapa 4: multi-universo (auto-channel)",
         "single_auto_text" => "Escolha <b>Desativado</b>.",
-        "multi_auto_text" => "Escolha <b>Ativado</b>. O bot lista os canais esperados para os seus universos: ✅ existe, ⚠️ o bot não consegue postar nele, ❌ a criar.",
+        "multi_auto_text" => "Escolha <b>Ativo</b>. O bot lista os canais esperados para os seus universos: ✅ existe, ⚠️ o bot não consegue postar nele, ❌ a criar.",
         "step_test_title" => "Etapa 5: testar e salvar",
         "single_test_text" => "Escolha <b>Sim</b> para receber uma notificação de teste em cada canal e clique em <b>Salvar</b>. Um resumo é postado no canal.",
         "multi_test_text" => "Escolha <b>Sim</b>: duas notificações de teste por tipo (universo padrão e outro universo) verificam se cada uma chega ao canal certo. Clique em <b>Salvar</b>.",
         "step_check_title" => "Verificação",
         "single_check_text" => "Digite <code>!ptre</code> para ver a configuração e depois cole a chave API de um relatório de espionagem para testar a importação. Ajuda: <code>!ptre !help</code>.",
         "multi_check_text" => "Digite <code>!ptre</code> para ver a configuração. Em um canal <code>ptre-br-1</code>, os comandos (<code>!ptre !last</code>, pesquisa…) são filtrados por esse universo. Ajuda: <code>!ptre !help</code>.",
-        "notes_title" => "Bom saber",
+        "notes_title" => "É bom saber",
         "notes_list" => "<ul><li>Os relatórios de espionagem postados em um Discord associado são <b>privados do seu time</b>. Sem associação, eles são públicos.</li><li>Um servidor Discord fica associado a <b>um só time</b>, mas vários servidores Discord podem usar o mesmo time (o seu e o dos seus aliados, por exemplo).</li><li>Para mudar de time, execute <code>/ptre-config</code> de novo com a Chave WO do novo time (ou cole-a em um canal).</li><li>Altere a configuração quando quiser com <code>/ptre-config</code>.</li><li><a href='/?page=privacy'>Política de privacidade</a> - <a href='/?page=terms'>Termos de uso</a> - <a href='https://discord.gg/WsJGC9G' target='_blank' rel='noopener'>Discord oficial do PTRE</a></li></ul>",
     ];
 
